@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "przychodnia", "przychodnia\przychodnia.csproj", "{0C164317-6531-4ED0-9BDD-D4F97727E008}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0C164317-6531-4ED0-9BDD-D4F97727E008}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0C164317-6531-4ED0-9BDD-D4F97727E008}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0C164317-6531-4ED0-9BDD-D4F97727E008}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0C164317-6531-4ED0-9BDD-D4F97727E008}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
